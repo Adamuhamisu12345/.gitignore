@@ -1,1 +1,6 @@
-# .gitignore
+# # Ignore system sensitive files
+*.log
+*.local
+.DS_Store
+secrets.txt
+gitignore
